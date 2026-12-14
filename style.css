@@ -445,7 +445,8 @@ footer a { gap: 5px; min-height: 40px; }
 }
 @media (max-width: 374px) {
   :root { --gutter: 16px; }
-  .contacts a { font-size: .79rem; }
+  .contacts { gap: 5px; }
+  .contacts a { font-size: .79rem; gap: 3px; }
   .contacts .icon { width: 16px; }
   nav { gap: 5vw; }
   .theme-toggle { margin-left: 14px; }

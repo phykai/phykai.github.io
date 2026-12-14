@@ -375,7 +375,7 @@ footer a { gap: 5px; min-height: 40px; }
   .bar { min-height: 70px; }
   .brand { font-size: 1.4rem; gap: 7px; }
   .brand img { width: 34px; }
-  nav { font-size: .9rem; gap: clamp(14px, 3vw, 22px); }
+  nav { font-size: .9rem; gap: 24px; }
   .theme-toggle { margin-left: 25px; }
   .theme-toggle::before { left: -7px; }
   .profile { grid-template-columns: min(27vw, 156px) 1fr; gap: 0 5vw; padding: 40px 0 30px; }
@@ -403,13 +403,10 @@ footer a { gap: 5px; min-height: 40px; }
   .investigator h3 { font-size: 1.4rem; }
   main + footer { margin-top: 20px; }
 }
-@media (max-width: 660px) {
-  .map-nav-prefix { display: none; }
-}
 @media (max-width: 560px) {
   .brand { font-size: 0; gap: 0; }
   .brand img { width: 39px; }
-  nav { gap: clamp(13px, 4.5vw, 24px); }
+  nav { gap: 6vw; }
   .profile {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto;
@@ -452,8 +449,8 @@ footer a { gap: 5px; min-height: 40px; }
   .contacts { gap: 5px; }
   .contacts a { font-size: .79rem; gap: 3px; }
   .contacts .icon { width: 16px; }
-  nav { gap: clamp(9px, 7vw - 13px, 13px); font-size: .85rem; }
-  .theme-toggle { margin-left: 8px; }
+  nav { gap: 5vw; }
+  .theme-toggle { margin-left: 14px; }
   .theme-toggle::before { display: none; }
   .investigator { flex-direction: column; }
   .note { gap: 2px 1em; }

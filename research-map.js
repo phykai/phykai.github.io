@@ -2,11 +2,8 @@
   const root=document.getElementById('research-map');
   if (!root) return;
   const main = root.closest('main');
-  const standalone = main.classList.contains('map-page');
-  const titleTag = standalone ? 'h2' : 'h3';
   const names = ['non-hermitian', 'dynamics', 'mixed-state'];
   const interestLinks = main.querySelectorAll('.interests li a');
-  const fullMapLink = root.querySelector('#km-head a');
 
   // J and P correspond to journal articles and preprints on the Research page.
   const research = {
@@ -224,10 +221,10 @@
           </div>
         </div>
         <div class="km-reference" aria-live="polite" aria-atomic="true">
-          <${titleTag}><a class="km-paper" rel="noopener noreferrer" target="_blank"><span></span>&nbsp;<span class="km-out" aria-hidden="true">↗</span></a></${titleTag}>
+          <h3><a class="km-paper" rel="noopener noreferrer" target="_blank"><span></span>&nbsp;<span class="km-out" aria-hidden="true">↗</span></a></h3>
           <p class="km-authors"></p>
           <p class="km-venue"></p>
-          <a class="more km-jump">View highlights <span aria-hidden="true">${standalone ? "→" : "↓"}</span></a>
+          <a class="more km-jump">View highlights <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </div>`);
@@ -435,47 +432,40 @@
     step(e.key==='ArrowRight'?1:-1);
     if(e.target.classList.contains('km-node'))paperButtons[active].focus({preventScroll:true});
   });
-  // Keep links stable when publication numbers change.
-  const fragments = new Map(keys.map(k => [k, '#' + research[k].url.split('/').pop()]));
+  // Use the paper identifier so a shared selection survives renumbering.
+  const fragments = new Map(keys.map(k => [k, '#research-map/' + research[k].url.split('/').pop()]));
   const jump = find('.km-jump');
   function syncSelection(field, key, interactive) {
-    const fragment = fragments.get(key);
-    jump.href = (standalone ? 'index.html#' : '#') + names[field];
-    if (standalone) {
-      if (interactive && location.hash !== fragment) {
-        history.replaceState(null, '', fragment);
-      }
-      return;
-    }
+    jump.href = '#' + names[field];
     main.dataset.area = names[field];
     interestLinks.forEach((link, i) => {
-      if (i === field) link.setAttribute('aria-current','true');
+      if (i === field) link.setAttribute('aria-current', 'true');
       else link.removeAttribute('aria-current');
     });
-    fullMapLink.href = 'research-map.html' + fragment;
+    const fragment = fragments.get(key);
+    if (interactive && location.hash !== fragment) {
+      history.replaceState(history.state, '', fragment);
+    }
   }
 
   function openArea(i) {
     if (i >= 0 && main.dataset.area !== names[i]) select(fields[i][3]);
   }
   function readLocation() {
-    if (standalone) {
-      select(keys.find(k => fragments.get(k) === location.hash) || keys[0]);
+    const key = keys.find(k => fragments.get(k) === location.hash);
+    if (key) {
+      select(key);
+      root.scrollIntoView({block: 'start', behavior: 'instant'});
     } else {
       openArea(names.indexOf(location.hash.slice(1)));
     }
   }
   interestLinks.forEach((link,i) => link.addEventListener('click', () => openArea(i)));
   window.addEventListener('hashchange', readLocation);
-  if (standalone) {
-    find('.map-fallback').remove();
-  } else {
-    main.querySelector('.home-map').hidden = false;
-    main.querySelector('.km-entry a').hidden = false;
-    select(keys[0]);
-  }
-  readLocation();
+  main.querySelector('.home-map').hidden = false;
+  main.querySelector('.km-entry a').hidden = false;
+  select(keys[0]);
   layout();
+  readLocation();
   new ResizeObserver(layout).observe(graph);
-
 })();

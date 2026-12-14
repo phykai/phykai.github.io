@@ -264,7 +264,7 @@ details p { margin: 8px 0; max-width: 78ch; font-size: .975rem; }
 .year-group > :is(h2, h3) { color: var(--accent); margin-top: 30px; font-weight: 440; }
 .paper { padding: 28px 0 28px 48px; position: relative; }
 .number { position: absolute; left: 0; top: 30px; color: var(--muted); font-size: .89rem; font-variant-numeric: tabular-nums; }
-.team-row { grid-template-columns: 34% 1fr; gap: 4%; padding: 48px 0; }
+.team-row { grid-template-columns: 34% 1fr; gap: 4%; padding: 32px 0; }
 .team-row h2, .investigator h3 { font-size: clamp(1.6rem, 2.27vw, 2.05rem); }
 .team-row .more { margin-top: .65em; }
 .investigator { gap: 32px; }
@@ -279,8 +279,8 @@ details p { margin: 8px 0; max-width: 78ch; font-size: .975rem; }
 }
 .member-list li + li {
   border-top: 1px solid var(--faint);
-  margin-top: 22px;
-  padding-top: 24px;
+  margin-top: 16px;
+  padding-top: 18px;
 }
 .member-list p { grid-column: 1 / -1; text-wrap: pretty; }
 .member-dates { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
@@ -344,7 +344,7 @@ footer a { gap: 5px; min-height: 40px; }
   .year-group, .team-row { grid-template-columns: 100%; gap: 0; }
   .page-head { padding-block: 40px 24px; }
   .year-group > :is(h2, h3) { margin-top: 19px; }
-  .team-row { gap: 22px; padding: 32px 0; }
+  .team-row { gap: 16px; padding: 24px 0; }
   .investigator h3 { font-size: 1.4rem; }
   main + footer { margin-top: 20px; }
 }

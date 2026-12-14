@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kai Zhang | School of Physics, Zhejiang University</title>
-  <meta name="description" content="Kai Zhang, Assistant Professor at Zhejiang University. Research on open quantum systems, non-Hermitian physics and mixed-state quantum phases.">
+  <meta name="description" content="Kai Zhang, Assistant Professor at Zhejiang University. Research on non-Hermitian physics, nonequilibrium many-body dynamics, and mixed-state phases of matter.">
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=7">
   <script src="theme.js"></script>
 </head>
 <body>
@@ -52,30 +52,50 @@
         <p>Kai Zhang is an Assistant Professor in the School of Physics at Zhejiang University. His current research focuses on non-equilibrium phases of matter in open quantum systems, non-Hermitian many-body physics, and mixed-state quantum phases.</p>
         <p>He received his Ph.D. from the Institute of Physics, Chinese Academy of Sciences, in 2022, where he worked in Chen Fang’s group. From 2022 to 2026, he was a Research Fellow in Kai Sun’s group at the University of Michigan. In May 2026, he joined Zhejiang University.</p>
       </section>
-      <section class="interests">
-        <h2>Research Interests</h2>
+      <section class="interests" aria-labelledby="interests-title">
+        <h2 id="interests-title">Research Interests</h2>
         <ul>
-          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="2.4" fill="currentColor" stroke="none"/><ellipse cx="18" cy="18" rx="15" ry="6.3" transform="rotate(-37 18 18)"/><ellipse cx="18" cy="18" rx="15" ry="6.3" transform="rotate(37 18 18)"/><circle cx="26.7" cy="9.1" r="2" fill="currentColor" stroke="none"/></svg><span>Open quantum systems</span></li>
-          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 25C13 25 12 8 20 8s6 16 12 16M4 11c7 0 8 17 15 17s7-16 13-16"/><circle cx="11.5" cy="18" r="2.2" fill="currentColor" stroke="none"/><circle cx="26" cy="18" r="2.2" fill="currentColor" stroke="none"/></svg><span>Non-Hermitian physics</span></li>
-          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><g transform="rotate(-28 18 18)"><ellipse cx="18" cy="18" rx="15.7" ry="9.6"/><ellipse cx="18" cy="18" rx="7.6" ry="3.1"/><path d="M2.3 18c.4 8.4 30.7 8.4 31.4 0M8 17.3c3 5.1 17 5.1 20 0"/></g></svg><span>Topological phases of matter</span></li>
-          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M2.5 18h3.3c2.6 0 2.3-6.7 4.3-6.7s2.5 14.5 4.4 14.5 1.7-21.1 4-21.1 1.9 24.6 4.2 24.6 2-16.3 4.3-16.3c1.9 0 1.4 5 4 5h2.5"/></svg><span>Non-equilibrium many-body quantum dynamics</span></li>
+          <li>
+            <a href="#non-hermitian">
+              <svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 25C13 25 12 8 20 8s6 16 12 16M4 11c7 0 8 17 15 17s7-16 13-16"/><circle cx="11.5" cy="18" r="2.2" fill="currentColor" stroke="none"/><circle cx="26" cy="18" r="2.2" fill="currentColor" stroke="none"/></svg>
+              <span>Non-Hermitian Physics<small>Spectral topology and the skin effect</small></span>
+              <svg class="icon direction" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#dynamics">
+              <svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M2.5 18h3.3c2.6 0 2.3-6.7 4.3-6.7s2.5 14.5 4.4 14.5 1.7-21.1 4-21.1 1.9 24.6 4.2 24.6 2-16.3 4.3-16.3c1.9 0 1.4 5 4 5h2.5"/></svg>
+              <span>Nonequilibrium <span class="term">Many-Body Dynamics</span><small>Quantum quenches and relaxation</small></span>
+              <svg class="icon direction" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#mixed-state">
+              <svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><g transform="rotate(-28 18 18)"><ellipse cx="18" cy="18" rx="15.7" ry="9.6"/><ellipse cx="18" cy="18" rx="7.6" ry="3.1"/><path d="M2.3 18c.4 8.4 30.7 8.4 31.4 0M8 17.3c3 5.1 17 5.1 20 0"/></g></svg>
+              <span>Mixed-State Phases of Matter<small>Symmetry breaking and <span class="term">long-range order</span></small></span>
+              <svg class="icon direction" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </a>
+          </li>
         </ul>
       </section>
     </div>
 
-    <section class="highlights">
+    <section id="non-hermitian" class="topic" aria-labelledby="non-hermitian-title">
       <div class="section-head">
-        <h2>Highlighted Works</h2>
+        <div>
+          <p class="eyebrow">Highlighted Works</p>
+          <h2 id="non-hermitian-title">Non-Hermitian Physics</h2>
+        </div>
         <a class="more" href="research.html">All publications <svg class="icon right" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
       </div>
 
       <article class="work">
         <img class="figure" src="figures/winding.svg" width="160" height="112" loading="lazy" alt="">
         <div>
-          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.126402" target="_blank" rel="noopener noreferrer">Correspondence between winding numbers and skin modes in non-Hermitian systems <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-          <p class="authors"><strong>Kai Zhang</strong><sup>#</sup>, Zhesen Yang<sup>#</sup>, Chen Fang</p>
+          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.126402" target="_blank" rel="noopener noreferrer">Correspondence between Winding Numbers and Skin Modes in <span class="term">Non-Hermitian</span> Systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong><sup>#</sup>, Zhesen Yang<sup>#</sup>, Chen Fang<sup>*</sup></p>
           <p class="journal"><em>Phys. Rev. Lett.</em> <strong>125</strong>, 126402 (2020).</p>
-          <details>
+          <details open>
             <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
             <p>We establish a correspondence between nonzero Bloch-spectrum winding under periodic boundary conditions and the emergence of the non-Hermitian skin effect under open boundary conditions in one dimension. This work reveals the topological origin of the non-Hermitian skin effect and provides a simple criterion for its occurrence.</p>
           </details>
@@ -85,8 +105,8 @@
       <article class="work">
         <img class="figure" src="figures/boundary.svg" width="160" height="112" loading="lazy" alt="">
         <div>
-          <h3><a href="https://www.nature.com/articles/s41467-022-30161-6" target="_blank" rel="noopener noreferrer">Universal non-Hermitian skin effect in two and higher dimensions <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-          <p class="authors"><strong>Kai Zhang</strong>, Zhesen Yang, Chen Fang</p>
+          <h3><a href="https://www.nature.com/articles/s41467-022-30161-6" target="_blank" rel="noopener noreferrer">Universal <span class="term">non-Hermitian</span> skin effect in two and higher dimensions&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong>, Zhesen Yang<sup>*</sup>, Chen Fang<sup>*</sup></p>
           <p class="journal"><em>Nat. Commun.</em> <strong>13</strong>, 2496 (2022).</p>
           <details>
             <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
@@ -98,8 +118,8 @@
       <article class="work">
         <img class="figure" src="figures/wave.svg" width="160" height="112" loading="lazy" alt="">
         <div>
-          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.131.036402" target="_blank" rel="noopener noreferrer">Dynamical degeneracy splitting and directional invisibility in non-Hermitian systems <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-          <p class="authors"><strong>Kai Zhang</strong>, Chen Fang, Zhesen Yang</p>
+          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.131.036402" target="_blank" rel="noopener noreferrer">Dynamical Degeneracy Splitting and Directional Invisibility in <span class="term">Non-Hermitian</span> Systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong>, Chen Fang<sup>*</sup>, Zhesen Yang<sup>*</sup></p>
           <p class="journal"><em>Phys. Rev. Lett.</em> <strong>131</strong>, 036402 (2023).</p>
           <details>
             <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
@@ -111,8 +131,8 @@
       <article class="work">
         <img class="figure" src="figures/surface.svg" width="160" height="112" loading="lazy" alt="">
         <div>
-          <h3><a href="https://journals.aps.org/prx/abstract/10.1103/cwwd-bclc" target="_blank" rel="noopener noreferrer">Algebraic non-Hermitian skin effect and generalized Fermi surface formula in arbitrary dimensions <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-          <p class="authors"><strong>Kai Zhang</strong>, Chang Shu, and Kai Sun</p>
+          <h3><a href="https://journals.aps.org/prx/abstract/10.1103/cwwd-bclc" target="_blank" rel="noopener noreferrer">Algebraic <span class="term">Non-Hermitian</span> Skin Effect and Generalized Fermi Surface Formula in Arbitrary Dimensions&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong>, Chang Shu, Kai Sun<sup>*</sup></p>
           <p class="journal"><em>Phys. Rev. X</em> <strong>15</strong>, 031039 (2025).</p>
           <details>
             <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
@@ -124,8 +144,8 @@
       <article class="work">
         <img class="figure" src="figures/zone.svg" width="160" height="112" loading="lazy" alt="">
         <div>
-          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.226402" target="_blank" rel="noopener noreferrer">Non-Hermitian bulk-boundary correspondence and auxiliary generalized Brillouin zone theory <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-          <p class="authors">Zhesen Yang<sup>#</sup>, <strong>Kai Zhang</strong><sup>#</sup>, Chen Fang, Jiangping Hu</p>
+          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.226402" target="_blank" rel="noopener noreferrer"><span class="term">Non-Hermitian</span> <span class="term">Bulk-Boundary</span> Correspondence and Auxiliary Generalized Brillouin Zone Theory&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors">Zhesen Yang<sup>#</sup>, <strong>Kai Zhang</strong><sup>#</sup>, Chen Fang<sup>*</sup>, Jiangping Hu<sup>*</sup></p>
           <p class="journal"><em>Phys. Rev. Lett.</em> <strong>125</strong>, 226402 (2020).</p>
           <details>
             <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
@@ -134,7 +154,177 @@
         </div>
       </article>
 
+      <details class="related">
+        <summary>More in Non-Hermitian Physics (16) <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+        <div class="related-group">
+          <h3>Preprints</h3>
+          <div>
+            <article class="paper">
+              <h4><a href="https://arxiv.org/abs/2604.27585" target="_blank" rel="noopener noreferrer">Observation of Universal Spectral Moments and the Dynamic <span class="term">Dispersive-to-Proliferative</span> Transition&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Jia-Xin Zhong, Chang Shu, Nan Cheng, Jee Woo Kim, <strong>Kai Zhang</strong>, Kai Sun<sup>*</sup>, Yun Jing<sup>*</sup></p>
+              <p class="journal"><em>arXiv</em>:2604.27585 (2026).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://arxiv.org/abs/2604.12939" target="_blank" rel="noopener noreferrer">Dynamical Poles in <span class="term">Non-Hermitian</span> Impurity Scattering&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Ao Yang<sup>*</sup>, <strong>Kai Zhang</strong>, Chen Fang</p>
+              <p class="journal"><em>arXiv</em>:2604.12939 (2026).</p>
+            </article>
+          </div>
+        </div>
+        <div class="related-group">
+          <h3>Publications</h3>
+          <div>
+            <article class="paper">
+              <h4><a href="https://doi.org/10.1360/SSPMA-2025-0106" target="_blank" rel="noopener noreferrer">Development and current situation of generalized Brillouin zone theory (in Chinese)&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Zeqi Xu, <strong>Kai Zhang</strong>, Zhesen Yang<sup>*</sup></p>
+              <p class="journal"><em>Sci. Sin. Phys. Mech. Astron.</em> <strong>56</strong>, 267201 (2026).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://journals.aps.org/prl/abstract/10.1103/9dhm-k5kf" target="_blank" rel="noopener noreferrer">Algebraic States in Continuum in <i>d</i>&nbsp;&gt;&nbsp;1 Dimensional Non-Hermitian Systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Ao Yang, <strong>Kai Zhang</strong>, Chen Fang<sup>*</sup></p>
+              <p class="journal"><em>Phys. Rev. Lett.</em> <strong>136</strong>, 156603 (2026).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://journals.aps.org/prb/abstract/10.1103/3927-n25r" target="_blank" rel="noopener noreferrer">Ultraspectral sensitivity and nonlocal bound states in algebraic <span class="term">non-Hermitian</span> skin effect&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Chang Shu, <strong>Kai Zhang</strong><sup>*</sup>, Kai Sun<sup>*</sup></p>
+              <p class="journal"><em>Phys. Rev. B</em> <strong>112</strong>, 235152 (2025).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://www.nature.com/articles/s41467-025-65682-3" target="_blank" rel="noopener noreferrer">Reply to: <span class="term">Bias-induced</span> electrostatic magnetoresistance in ferromagnet/chiral systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Yufei Zhao, <strong>Kai Zhang</strong>, Jiewen Xiao, Kai Sun, Binghai Yan<sup>*</sup></p>
+              <p class="journal"><em>Nat. Commun.</em> <strong>16</strong>, 9864 (2025).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://journals.aps.org/prb/abstract/10.1103/rrxt-s2jp" target="_blank" rel="noopener noreferrer"><span class="term">Non-Bloch</span> Dirac points and phase diagram in the stacked <span class="term">non-Hermitian</span> <span class="term">Su-Schrieffer-Heeger</span> model&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Megan Schoenzeit, Chang Shu, <strong>Kai Zhang</strong>, Kai Sun</p>
+              <p class="journal"><em>Phys. Rev. B</em> <strong>111</strong>, L241109 (2025).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://www.nature.com/articles/s42005-025-02037-w" target="_blank" rel="noopener noreferrer">Tailoring bound state geometry in <span class="term">high-dimensional</span> <span class="term">non-hermitian</span> systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Ao Yang<sup>#</sup>, Zixi Fang<sup>#</sup>, <strong>Kai Zhang</strong><sup>*</sup>, Chen Fang<sup>*</sup></p>
+              <p class="journal"><em>Commun. Phys.</em> <strong>8</strong>, 124 (2025).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://www.nature.com/articles/s41467-024-55433-1" target="_blank" rel="noopener noreferrer">Magnetochiral charge pumping due to charge trapping and skin effect in <span class="term">chirality-induced</span> spin selectivity&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Yufei Zhao<sup>#</sup>, <strong>Kai Zhang</strong><sup>#</sup>, Jiewen Xiao, Kai Sun, Binghai Yan<sup>*</sup></p>
+              <p class="journal"><em>Nat. Commun.</em> <strong>16</strong>, 37 (2025).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://link.aps.org/doi/10.1103/PhysRevLett.133.216401" target="_blank" rel="noopener noreferrer">Universal Spectral Moment Theorem and Its Applications in <span class="term">Non-Hermitian</span> Systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Nan Cheng, Chang Shu, <strong>Kai Zhang</strong>, Xiaoming Mao, Kai Sun</p>
+              <p class="journal"><em>Phys. Rev. Lett.</em> <strong>133</strong>, 216401 (2024).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://link.aps.org/doi/10.1103/PhysRevB.109.184302" target="_blank" rel="noopener noreferrer"><span class="term">Loss-induced</span> universal <span class="term">one-way</span> transport in periodically driven systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Chang Shu, <strong>Kai Zhang</strong><sup>*</sup>, Kai Sun<sup>*</sup></p>
+              <p class="journal"><em>Phys. Rev. B</em> <strong>109</strong>, 184302 (2024).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.109.053503" target="_blank" rel="noopener noreferrer">Topologically protected exceptional points and reentrant <i>PT</i> phase in an exact ternary model&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Chulwon Lee<sup>#</sup>, <strong>Kai Zhang</strong><sup>#</sup>, Jinyan Miao, Kai Sun<sup>*</sup>, Hui Deng<sup>*</sup></p>
+              <p class="journal"><em>Phys. Rev. A</em> <strong>109</strong>, 053503 (2024).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://link.aps.org/doi/10.1103/PhysRevB.109.165127" target="_blank" rel="noopener noreferrer">Edge theory of <span class="term">non-Hermitian</span> skin modes in higher dimensions&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors"><strong>Kai Zhang</strong><sup>*</sup>, Zhesen Yang<sup>*</sup>, Kai Sun<sup>*</sup></p>
+              <p class="journal"><em>Phys. Rev. B</em> <strong>109</strong>, 165127 (2024).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.109.023317" target="_blank" rel="noopener noreferrer"><span class="term">Geometry-dependent</span> skin effect and anisotropic Bloch oscillations in a <span class="term">non-Hermitian</span> optical lattice&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Yi Qin, <strong>Kai Zhang</strong><sup>*</sup>, Linhu Li<sup>*</sup></p>
+              <p class="journal"><em>Phys. Rev. A</em> <strong>109</strong>, 023317 (2024).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://doi.org/10.1016/j.scib.2023.09.013" target="_blank" rel="noopener noreferrer">Observation of the <span class="term">geometry-dependent</span> skin effect and dynamical degeneracy splitting&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Tuo Wan, <strong>Kai Zhang</strong>, Junkai Li, Zhesen Yang<sup>*</sup>, Zhaoju Yang<sup>*</sup></p>
+              <p class="journal"><em>Sci. Bull.</em> <strong>68</strong>, 2330–2335 (2023).</p>
+            </article>
+            <article class="paper">
+              <h4><a href="https://link.aps.org/doi/10.1103/PhysRevB.108.165132" target="_blank" rel="noopener noreferrer"><span class="term">Point-gap</span> bound states in <span class="term">non-Hermitian</span> systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h4>
+              <p class="authors">Zixi Fang, Chen Fang<sup>*</sup>, <strong>Kai Zhang</strong><sup>*</sup></p>
+              <p class="journal"><em>Phys. Rev. B</em> <strong>108</strong>, 165132 (2023).</p>
+            </article>
+          </div>
+        </div>
+      </details>
+
       <p class="note"><span><sup>#</sup> Equal contribution.</span> <span><sup>*</sup> Corresponding author.</span></p>
+    </section>
+
+    <section id="dynamics" class="topic" aria-labelledby="dynamics-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Highlighted Works</p>
+          <h2 id="dynamics-title">Nonequilibrium <span class="term">Many-Body Dynamics</span></h2>
+        </div>
+        <a class="more" href="research.html">All publications <svg class="icon right" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+
+      <article class="work">
+        <img class="figure" src="figures/backflow.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://journals.aps.org/prb/abstract/10.1103/vvf8-ktpq" target="_blank" rel="noopener noreferrer">Dynamical quantum phase transitions and <span class="term">many-body</span> backflow in open quantum systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong><sup>#</sup>, Chang Shu<sup>#</sup>, Kai Sun<sup>*</sup></p>
+          <p class="journal"><em>Phys. Rev. B</em> <strong>113</strong>, L180302 (2026).</p>
+          <details open>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We show that a dynamical quantum phase transition can survive particle loss or particle gain alone. When both processes occur, quantum jumps can return the system to its initial particle-number sector. This many-body backflow generally rounds off the transition.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="work">
+        <img class="figure" src="figures/fronts.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.2.043167" target="_blank" rel="noopener noreferrer">Helical damping and dynamical critical skin effect in open quantum systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors">Chun-Hui Liu, <strong>Kai Zhang</strong>, Zhesen Yang, Shu Chen<sup>*</sup></p>
+          <p class="journal"><em>Phys. Rev. Research</em> <strong>2</strong>, 043167 (2020).</p>
+          <details>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We identify helical damping in a fermion chain with a ℤ₂ skin effect. Two sharp fronts move in opposite directions, separating regions where the local particle density relaxes exponentially from those where it relaxes as a power law.</p>
+          </details>
+        </div>
+      </article>
+
+      <p class="note"><span><sup>#</sup> Equal contribution.</span> <span><sup>*</sup> Corresponding author.</span></p>
+    </section>
+
+    <section id="mixed-state" class="topic" aria-labelledby="mixed-state-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Highlighted Works</p>
+          <h2 id="mixed-state-title">Mixed-State Phases of Matter</h2>
+        </div>
+        <a class="more" href="research.html">All publications <svg class="icon right" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+
+      <article class="work">
+        <img class="figure" src="figures/sectors.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://arxiv.org/abs/2610.00474" target="_blank" rel="noopener noreferrer">Algebraic Relaxation of <span class="term">Strong-to-Weak</span> <span class="term">Symmetry-Breaking</span> Order via <span class="term">Charge-Sector</span> Broadening&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors">Zi-Xi Fang, <strong>Kai Zhang</strong><sup>*</sup></p>
+          <p class="journal"><em>arXiv</em>:2610.00474 (2026).</p>
+          <details open>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We study how long-range order decays when a mixed quantum state exchanges charge with its environment. For ℤ₂ symmetry, the decay is exponential. For U(1) symmetry, the state spreads across charge sectors and the connected Rényi-1 correlation decays as a power law. Charge transport sets the late-time exponent.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="work">
+        <img class="figure" src="figures/scaling.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://arxiv.org/abs/2603.06363" target="_blank" rel="noopener noreferrer">Universal Dynamical Scaling of <span class="term">Strong-to-Weak</span> Spontaneous Symmetry Breaking in Open Quantum Systems&nbsp;<svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors">Chang Shu, <strong>Kai Zhang</strong><sup>*</sup>, Zhu-Xi Luo<sup>*</sup>, Yizhi You<sup>*</sup>, Kai Sun<sup>*</sup></p>
+          <p class="journal"><em>arXiv</em>:2603.06363 (2026).</p>
+          <details>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We track the growth of long-range order in one-dimensional open quantum systems. The Rényi-2 correlation length grows exponentially for ℤ₂ symmetry and as a power law for U(1) symmetry. This distinction persists even when both systems have gapless dynamics.</p>
+          </details>
+        </div>
+      </article>
+
+      <p class="note"><span><sup>*</sup> Corresponding author.</span></p>
     </section>
   </main>
   <footer class="wrap">

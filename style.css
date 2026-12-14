@@ -202,20 +202,69 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
 .overview h2 { margin-bottom: 18px; }
 .biography p { font-size: 1.025rem; text-wrap: pretty; }
 .interests ul { list-style: none; padding: 0; margin-top: -8px; }
-.interests li {
+.interests a {
   display: flex;
   align-items: center;
-  gap: 16px;
-  min-height: 59px;
-  padding: 10px 0;
-  line-height: 1.5;
+  gap: 14px;
+  padding: 15px 0;
+  color: var(--ink);
+  font-weight: 550;
+  line-height: 1.4;
+  letter-spacing: -.014em;
   text-wrap: pretty;
 }
+.interests small {
+  display: block;
+  margin-top: 4px;
+  font: 400 .863rem/1.45 Inter, sans-serif;
+  color: var(--muted);
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+.term { display: inline-block; max-width: 100%; }
 .interests li + li { border-top: 1px solid var(--faint); }
 .topic-icon { color: var(--accent); width: 34px; height: 34px; stroke-width: 1.52; }
+.direction {
+  margin-left: auto;
+  color: var(--arrow-color, var(--muted));
+  transform: var(--arrow-turn);
+  transition: transform .2s;
+}
+.interests a:hover, .interests a:hover .direction { color: var(--accent); }
+.interests a:hover .direction { transform: var(--arrow-turn, translateX(3px)); }
+
+/* A topic link selects a reading list. Older browsers show all three in order. */
+.topic { padding-top: 44px; scroll-margin-top: clamp(0px, 100svh - 490px, 380px); }
+@supports selector(:has(:target)) {
+  main:has(.topic:target) .topic:not(:target),
+  main:not(:has(.topic:target)) .topic:not(#non-hermitian) { display: none; }
+  main:not(:has(#dynamics:target, #mixed-state:target)) a[href="#non-hermitian"],
+  main:has(#dynamics:target) a[href="#dynamics"],
+  main:has(#mixed-state:target) a[href="#mixed-state"] {
+    color: var(--accent);
+    --arrow-color: var(--accent);
+    --arrow-turn: rotate(90deg);
+  }
+}
+.section-head h2 { text-wrap: balance; }
+.eyebrow {
+  margin-bottom: 12px;
+  color: var(--accent);
+  font: 600 .75rem/1.4 Inter, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.section-head .more { align-self: end; }
+.related { border-block: 1px solid var(--line); }
+.related > summary { padding: 16px 0; font-size: .97rem; width: 100%; gap: 12px; }
+.related-group { display: grid; grid-template-columns: 20% 1fr; border-top: 1px solid var(--faint); }
+.related-group > h3 { margin-top: 22px; }
+.related .paper { padding: 21px 0; }
+.related .paper h4 { font-size: 1.3rem; }
+.related .authors { margin-top: 5px; }
+.related .authors, .related .journal { font-size: .88rem; }
 
 /* Publications */
-.highlights { padding-top: 50px; }
 .section-head, .page-head { justify-content: space-between; gap: 14px; flex-wrap: wrap; }
 .section-head { padding-bottom: 10px; }
 .more {
@@ -251,8 +300,8 @@ summary {
 }
 summary::-webkit-details-marker { display: none; }
 summary .icon { transition: transform .2s; width: 1em; }
-details[open] .icon { transform: rotate(180deg); }
-details p { margin: 8px 0; max-width: 78ch; font-size: .975rem; }
+details[open] > summary .icon { transform: rotate(180deg); }
+.work details p { margin: 8px 0; max-width: 78ch; font-size: .975rem; }
 .note { display: flex; flex-wrap: wrap; font-size: .84rem; color: var(--muted); gap: 0 1.3em; margin: 22px 0; }
 .page-head { padding: 68px 0 40px; }
 .publication-links { display: flex; gap: 4px clamp(20px, 3vw, 36px); flex-wrap: wrap; }
@@ -306,7 +355,7 @@ footer a { gap: 5px; min-height: 40px; }
   .affiliation { font-size: 1rem; }
   .role { font-size: 1.125rem; }
   .overview { grid-template-columns: 1.45fr 1fr; gap: 5vw; }
-  .interests li { gap: 12px; }
+  .interests a { gap: 10px; }
   .biography p { font-size: 1rem; }
 }
 @media (max-width: 920px) {
@@ -335,7 +384,9 @@ footer a { gap: 5px; min-height: 40px; }
   .overview h2 { margin-bottom: 14px; }
   .interests li { min-height: 54px; font-size: 1rem; }
   .topic-icon { width: 30px; height: 30px; }
-  .highlights { padding-top: 35px; }
+  .topic { padding-top: 32px; scroll-margin-top: clamp(0px, 100svh - 495px, 330px); }
+  .related-group { display: block; }
+  .related .paper h4 { font-size: 1.2rem; }
   .section-head { gap: 2px 14px; }
   .work { grid-template-columns: 19% 1fr; gap: 5%; padding-block: 26px 20px; }
   .paper { padding: 22px 0 22px 32px; }
@@ -374,6 +425,10 @@ footer a { gap: 5px; min-height: 40px; }
   .figure { display: none; }
   .section-head, .page-head { flex-direction: column; align-items: start; gap: 2px; }
   .section-head { border-bottom: 1px solid var(--faint); }
+  .section-head .more { align-self: start; }
+  .eyebrow { margin-bottom: 9px; font-size: .7rem; }
+  .interests a { padding-block: 14px; }
+  .interests small { font-size: .8125rem; }
   .page-head :is(h1, h2) { font-size: 2.7rem; }
   .section-head .more, .page-head .more { font-size: .9rem; }
   .investigator { align-items: start; gap: 18px; }
@@ -397,7 +452,7 @@ footer a { gap: 5px; min-height: 40px; }
   .note { gap: 2px 1em; }
 }
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  :root { scroll-behavior: auto; }
   *, *::after { transition: none !important; }
   .art:hover img { transform: none; }
 }

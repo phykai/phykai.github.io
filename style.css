@@ -270,6 +270,23 @@ details p { margin: 8px 0; max-width: 78ch; font-size: .975rem; }
 .investigator { gap: 32px; }
 .investigator > a { width: 128px; flex-shrink: 0; }
 .investigator p { margin-top: 6px; }
+.member-list { list-style: none; padding: 0; }
+.member-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 16px;
+  align-items: baseline;
+}
+.member-list li + li {
+  border-top: 1px solid var(--faint);
+  margin-top: 22px;
+  padding-top: 24px;
+}
+.member-list p { grid-column: 1 / -1; text-wrap: pretty; }
+.member-dates { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+.member-role { display: flex; align-items: center; flex-wrap: wrap; gap: 3px 20px; }
+.member-role .more { min-height: 30px; margin: 0; gap: 5px; font-size: .91rem; }
+.member-role .icon { width: 1em; height: 1em; }
 footer {
   justify-content: space-between;
   gap: 10px;
@@ -362,6 +379,10 @@ footer a { gap: 5px; min-height: 40px; }
   .investigator { align-items: start; gap: 18px; }
   .investigator > a { width: 80px; }
   .investigator p, .investigator .more { font-size: .9rem; }
+  .member-list li { grid-template-columns: 1fr; gap: 2px; }
+  .member-list h3 { font-size: 1.35rem; }
+  .member-list p { grid-row: 2; font-size: .95rem; }
+  .member-dates { font-size: .85rem; }
   footer { font-size: .76rem; flex-wrap: wrap; padding-block: 16px; }
   .sep { margin: 0 .1em; }
 }

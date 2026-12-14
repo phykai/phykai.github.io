@@ -1,185 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Kai Zhang</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kai Zhang | School of Physics, Zhejiang University</title>
+  <meta name="description" content="Kai Zhang (张锴), Assistant Professor at Zhejiang University. Research on open quantum systems, non-Hermitian physics and mixed-state quantum phases.">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="theme.js"></script>
 </head>
 <body>
-
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="site-title">Kai Zhang</div>
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead" id="top">
+    <div class="wrap bar">
+      <a href="index.html" class="brand" aria-label="Kai Zhang"><img src="mark.svg" width="43" height="40" alt="">Kai Zhang</a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
         <a href="team.html">Team</a>
         <a href="research.html">Research</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Dark mode" hidden>
+        <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.1A9 9 0 0 1 9.9 3.4a9 9 0 1 0 10.7 10.7Z"/></svg>
+        <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+      </button>
     </div>
   </header>
+  <main id="main" class="wrap">
+    <section class="profile" aria-labelledby="name">
+      <img class="portrait" src="kai.png" width="1148" height="1371" alt="Kai Zhang" fetchpriority="high">
+      <div class="identity">
+        <h1 id="name">Kai Zhang <span lang="zh-Hans">张锴</span></h1>
+        <p class="role">Assistant Professor</p>
+        <p class="affiliation">School of Physics, Zhejiang University</p>
+        <p class="location"><svg class="icon pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5.8-8 12-8 12s-8-6.2-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.9"/></svg>Hangzhou, China</p>
+      </div>
+      <div class="contacts">
+        <a href="mailto:phykai@zju.edu.cn" title="phykai@zju.edu.cn"><svg class="icon email" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=4ITLYR4AAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon scholar" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9 12 3.6 23 9l-11 5.4L1 9Zm4.2 2.1v5.6c3 3.4 10.6 3.4 13.6 0v-5.6M22 10v6"/></svg>Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-9684-7016" target="_blank" rel="noopener noreferrer"><svg class="icon orcid" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.35"/><path d="M8.2 10.4v6M11.5 7.9H14a4.25 4.25 0 0 1 0 8.5h-2.5Z"/><circle cx="8.2" cy="7.45" r="1.05" fill="currentColor" stroke="none"/></svg>ORCID</a>
+      </div>
+      <div class="art" aria-hidden="true">
+        <img src="winding.svg" width="520" height="340" alt="">
+      </div>
+    </section>
 
-  <main class="site-container home-grid">
+    <div class="overview">
+      <section class="biography">
+        <h2>Biography</h2>
+        <p>Kai Zhang is an Assistant Professor in the School of Physics at Zhejiang University. His current research focuses on non-equilibrium phases of matter in open quantum systems, non-Hermitian many-body physics, and mixed-state quantum phases.</p>
+        <p>He received his Ph.D. from the Institute of Physics, Chinese Academy of Sciences, in 2022, where he worked in Chen Fang’s group. From 2022 to 2026, he was a Research Fellow in Kai Sun’s group at the University of Michigan. In May 2026, he joined Zhejiang University.</p>
+      </section>
+      <section class="interests">
+        <h2>Research Interests</h2>
+        <ul>
+          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="2.4" fill="currentColor" stroke="none"/><ellipse cx="18" cy="18" rx="15" ry="6.3" transform="rotate(-37 18 18)"/><ellipse cx="18" cy="18" rx="15" ry="6.3" transform="rotate(37 18 18)"/><circle cx="26.7" cy="9.1" r="2" fill="currentColor" stroke="none"/></svg><span>Open quantum systems</span></li>
+          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 25C13 25 12 8 20 8s6 16 12 16M4 11c7 0 8 17 15 17s7-16 13-16"/><circle cx="11.5" cy="18" r="2.2" fill="currentColor" stroke="none"/><circle cx="26" cy="18" r="2.2" fill="currentColor" stroke="none"/></svg><span>Non-Hermitian physics</span></li>
+          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><g transform="rotate(-28 18 18)"><ellipse cx="18" cy="18" rx="15.7" ry="9.6"/><ellipse cx="18" cy="18" rx="7.6" ry="3.1"/><path d="M2.3 18c.4 8.4 30.7 8.4 31.4 0M8 17.3c3 5.1 17 5.1 20 0"/></g></svg><span>Topological phases of matter</span></li>
+          <li><svg class="topic-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M2.5 18h3.3c2.6 0 2.3-6.7 4.3-6.7s2.5 14.5 4.4 14.5 1.7-21.1 4-21.1 1.9 24.6 4.2 24.6 2-16.3 4.3-16.3c1.9 0 1.4 5 4 5h2.5"/></svg><span>Non-equilibrium many-body quantum dynamics</span></li>
+        </ul>
+      </section>
+    </div>
 
-    <aside class="sidebar">
-      <img src="kai.png" alt="Kai Zhang" class="profile-photo">
+    <section class="highlights">
+      <div class="section-head">
+        <h2>Highlighted Works</h2>
+        <a class="more" href="research.html">All publications <svg class="icon right" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
 
-      <h2>Kai Zhang</h2>
+      <article class="work">
+        <img class="figure" src="figures/winding.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.126402" target="_blank" rel="noopener noreferrer">Correspondence between winding numbers and skin modes in non-Hermitian systems <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong><sup>#</sup>, Zhesen Yang<sup>#</sup>, Chen Fang</p>
+          <p class="journal"><em>Phys. Rev. Lett.</em> <strong>125</strong>, 126402 (2020).</p>
+          <details>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We establish a correspondence between nonzero Bloch-spectrum winding under periodic boundary conditions and the emergence of the non-Hermitian skin effect under open boundary conditions in one dimension. This work reveals the topological origin of the non-Hermitian skin effect and provides a simple criterion for its occurrence.</p>
+          </details>
+        </div>
+      </article>
 
-      <p class="side-item">
-        <i class="fa-solid fa-location-dot"></i>Hangzhou, CN
-      </p>
+      <article class="work">
+        <img class="figure" src="figures/boundary.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://www.nature.com/articles/s41467-022-30161-6" target="_blank" rel="noopener noreferrer">Universal non-Hermitian skin effect in two and higher dimensions <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong>, Zhesen Yang, Chen Fang</p>
+          <p class="journal"><em>Nat. Commun.</em> <strong>13</strong>, 2496 (2022).</p>
+          <details>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We establish a universal spectral theorem showing that non-Hermitian Hamiltonians without the non-Hermitian skin effect occupy a measure-zero subset of parameter space. We further uncover a new phenomenon, termed the geometry-dependent skin effect, in which wave functions generically accumulate at the boundaries of open polygons but become extended under special geometries selected by symmetry.</p>
+          </details>
+        </div>
+      </article>
 
-      <p class="side-item">
-        <i class="fa-solid fa-building-columns"></i>Zhejiang University
-      </p>
+      <article class="work">
+        <img class="figure" src="figures/wave.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.131.036402" target="_blank" rel="noopener noreferrer">Dynamical degeneracy splitting and directional invisibility in non-Hermitian systems <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong>, Chen Fang, Zhesen Yang</p>
+          <p class="journal"><em>Phys. Rev. Lett.</em> <strong>131</strong>, 036402 (2023).</p>
+          <details>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We establish dynamical degeneracy splitting as a framework linking the frequency-resolved non-Hermitian skin effect to anomalous Green's-function behavior, spectral broadening, scattering, and wave-packet directional invisibility in higher-dimensional non-Hermitian systems.</p>
+          </details>
+        </div>
+      </article>
 
-      <p class="side-item">
-        <i class="fa-solid fa-envelope"></i>
-        <a href="mailto:phykai@zju.edu.cn">Email</a>
-      </p>
+      <article class="work">
+        <img class="figure" src="figures/surface.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://journals.aps.org/prx/abstract/10.1103/cwwd-bclc" target="_blank" rel="noopener noreferrer">Algebraic non-Hermitian skin effect and generalized Fermi surface formula in arbitrary dimensions <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors"><strong>Kai Zhang</strong>, Chang Shu, and Kai Sun</p>
+          <p class="journal"><em>Phys. Rev. X</em> <strong>15</strong>, 031039 (2025).</p>
+          <details>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We uncover the quasi-long-range algebraic localization of the higher-dimensional skin effect and establish the generalized Fermi surface framework.</p>
+          </details>
+        </div>
+      </article>
 
-      <p class="side-item">
-        <i class="fa-brands fa-google-scholar"></i>
-        <a href="https://scholar.google.com/citations?hl=en&user=4ITLYR4AAAAJ" target="_blank">
-          Google Scholar
-        </a>
-      </p>
+      <article class="work">
+        <img class="figure" src="figures/zone.svg" width="160" height="112" loading="lazy" alt="">
+        <div>
+          <h3><a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.226402" target="_blank" rel="noopener noreferrer">Non-Hermitian bulk-boundary correspondence and auxiliary generalized Brillouin zone theory <svg class="icon up-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+          <p class="authors">Zhesen Yang<sup>#</sup>, <strong>Kai Zhang</strong><sup>#</sup>, Chen Fang, Jiangping Hu</p>
+          <p class="journal"><em>Phys. Rev. Lett.</em> <strong>125</strong>, 226402 (2020).</p>
+          <details>
+            <summary>Summary <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <p>We develop a systematic analytic method for calculating the generalized Brillouin zone and open-boundary continuum spectrum of generic one-dimensional non-Hermitian band systems, rendering a broad class of non-Hermitian lattice Hamiltonians analytically tractable.</p>
+          </details>
+        </div>
+      </article>
 
-      <p class="side-item">
-        <i class="fa-brands fa-orcid"></i>
-        <a href="https://orcid.org/0000-0002-9684-7016" target="_blank">
-          ORCID
-        </a>
-      </p>
-    </aside>
-
-<section class="main-content">
-
-<section>
-<h1>Biography</h1>
-
-<p>
-  Kai Zhang is an Assistant Professor in the School of Physics at Zhejiang University. His current research focuses on non-equilibrium phases of matter in open quantum systems, non-Hermitian many-body physics, and mixed-state quantum phases.        
-</p> 
-
-<p>
-  He received his Ph.D. from the Institute of Physics, Chinese Academy of Sciences, in 2022, where he worked in Chen Fang’s group. From 2022 to 2026, he was a Research Fellow in Kai Sun’s group at the University of Michigan. In May 2026, he joined Zhejiang University.
-</p>
-</section>
-
-<section>
-<h1>Research Interests</h1>
-<p>
-  Open quantum systems; Non-Hermitian physics; topological phases of matter; non-equilibrium many-body quantum dynamics.
-</p>
-</section>
-
-<section class="highlighted-works">
-<h1>Highlighted Works</h1>
-
-<div class="work-item">
-  <h2>
-    <span class="work-number">1.</span>
-    <a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.126402" target="_blank">
-      Correspondence between winding numbers and skin modes in non-Hermitian systems
-    </a>
-  </h2>
-  <p class="work-authors">
-    <strong>Kai Zhang</strong><sup>#</sup>, Zhesen Yang<sup>#</sup>, Chen Fang,
-    <em>Phys. Rev. Lett.</em> <strong>125</strong>, 126402 (2020).
-  </p>
-  <p class="work-summary">
-    We establish a correspondence between nonzero Bloch-spectrum winding under periodic
-    boundary conditions and the emergence of the non-Hermitian skin effect under open
-    boundary conditions in one dimension. This work reveals the topological origin of
-    the non-Hermitian skin effect and provides a simple criterion for its occurrence.
-  </p>
-</div>
-
-<div class="work-item">
-  <h2>
-    <span class="work-number">2.</span>
-    <a href="https://www.nature.com/articles/s41467-022-30161-6" target="_blank">
-      Universal non-Hermitian skin effect in two and higher dimensions
-    </a>
-  </h2>
-  <p class="work-authors">
-    <strong>Kai Zhang</strong>, Zhesen Yang, Chen Fang,
-    <em>Nat. Commun.</em> <strong>13</strong>, 2496 (2022).
-  </p>
-  <p class="work-summary">
-    We establish a universal spectral theorem showing that non-Hermitian Hamiltonians
-    without the non-Hermitian skin effect occupy a measure-zero subset of parameter space.
-    We further uncover a new phenomenon, termed the geometry-dependent skin effect,
-    in which wave functions generically accumulate at the boundaries of open polygons
-    but become extended under special geometries selected by symmetry.
-  </p>
-</div>
-
-<div class="work-item">
-  <h2>
-    <span class="work-number">3.</span>
-    <a href="https://link.aps.org/doi/10.1103/PhysRevLett.131.036402" target="_blank">
-      Dynamical degeneracy splitting and directional invisibility in non-Hermitian systems
-    </a>
-  </h2>
-  <p class="work-authors">
-    <strong>Kai Zhang</strong>, Chen Fang, Zhesen Yang,
-    <em>Phys. Rev. Lett.</em> <strong>131</strong>, 036402 (2023).
-  </p>
-  <p class="work-summary">
-    We establish dynamical degeneracy splitting as a framework linking the
-    frequency-resolved non-Hermitian skin effect to anomalous Green's-function
-    behavior, spectral broadening, scattering, and wave-packet directional
-    invisibility in higher-dimensional non-Hermitian systems.
-  </p>
-</div>
-
-<div class="work-item">
-  <h2>
-    <span class="work-number">4.</span>
-    <a href="https://journals.aps.org/prx/abstract/10.1103/cwwd-bclc" target="_blank">
-      Algebraic non-Hermitian skin effect and generalized Fermi surface formula in arbitrary dimensions
-    </a>
-  </h2>
-  <p class="work-authors">
-    <strong>Kai Zhang</strong>, Chang Shu, and Kai Sun,
-    <em>Phys. Rev. X</em> <strong>15</strong>, 031039 (2025).
-  </p>
-  <p class="work-summary">
-    We uncover the quasi-long-range algebraic localization of the higher-dimensional
-    skin effect and establish the generalized Fermi surface framework.
-  </p>
-</div>
-
-<div class="work-item">
-  <h2>
-    <span class="work-number">5.</span>
-    <a href="https://link.aps.org/doi/10.1103/PhysRevLett.125.226402" target="_blank">
-      Non-Hermitian bulk-boundary correspondence and auxiliary generalized Brillouin zone theory
-    </a>
-  </h2>
-  <p class="work-authors">
-    Zhesen Yang<sup>#</sup>, <strong>Kai Zhang</strong><sup>#</sup>,
-    Chen Fang, Jiangping Hu,
-    <em>Phys. Rev. Lett.</em> <strong>125</strong>, 226402 (2020).
-  </p>
-  <p class="work-summary">
-    We develop a systematic analytic method for calculating the generalized Brillouin
-    zone and open-boundary continuum spectrum of generic one-dimensional non-Hermitian
-    band systems, rendering a broad class of non-Hermitian lattice Hamiltonians
-    analytically tractable.
-  </p>
-</div>
-
-<p class="note"><sup>#</sup> Equal contribution.  <sup>*</sup> Corresponding author.</p>
-</section>
-
-</section>
+      <p class="note"><span><sup>#</sup> Equal contribution.</span> <span><sup>*</sup> Corresponding author.</span></p>
+    </section>
   </main>
-
+  <footer class="wrap">
+    <span>© Kai Zhang <span class="sep">/</span> Zhejiang University</span>
+    <a href="#top">Back to top <svg class="icon up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
 </body>
 </html>

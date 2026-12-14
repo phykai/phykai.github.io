@@ -351,7 +351,7 @@ footer a { gap: 5px; min-height: 40px; }
 /* Compact layouts */
 @media (max-width: 1100px) {
   :root { --gutter: 5vw; }
-  .contacts { gap: 18px; }
+  .contacts { gap: 16px; }
   .affiliation { font-size: 1rem; }
   .role { font-size: 1.125rem; }
   .overview { grid-template-columns: 1.45fr 1fr; gap: 5vw; }
@@ -360,7 +360,7 @@ footer a { gap: 5px; min-height: 40px; }
 }
 @media (max-width: 920px) {
   .profile { grid-template-columns: 133px max-content 1fr; column-gap: 20px; min-height: 302px; }
-  .contacts { gap: 16px; margin-top: 10px; }
+  .contacts { margin-top: 10px; }
   .contacts a, .location { font-size: .875rem; }
   .affiliation { font-size: .94rem; }
   .overview { grid-template-columns: 1.28fr 1fr; }
@@ -378,6 +378,9 @@ footer a { gap: 5px; min-height: 40px; }
   .theme-toggle { margin-left: 25px; }
   .theme-toggle::before { left: -7px; }
   .profile { grid-template-columns: min(27vw, 156px) 1fr; gap: 0 5vw; padding: 40px 0 30px; }
+  .contacts { width: min(100%, 375px); gap: 8px; justify-content: space-between; }
+  .contacts a { gap: 4px; }
+  .contacts .icon { width: 17px; height: 17px; }
   .art { display: none; }
   .affiliation { text-wrap: balance; }
   .overview { grid-template-columns: 1fr; gap: 36px; padding-block: 38px 32px; }
@@ -415,8 +418,7 @@ footer a { gap: 5px; min-height: 40px; }
   .art { display: block; width: min(100%,320px); opacity: .72; }
   .identity { grid-area: 2 / 1; }
   .identity h1 { margin-block: 3px 7px; }
-  .contacts { grid-area: 3 / 1; justify-self: center; gap: min(6vw, 36px); margin-top: 14px; }
-  .contacts a { font-size: .875rem; gap: 6px; }
+  .contacts { grid-area: 3 / 1; justify-self: center; margin-top: 14px; }
   .role { font-size: 1rem; }
   .affiliation, .identity .location { font-size: .86rem; }
   .identity .location { justify-content: center; gap: 3px; margin-top: 4px; }
@@ -443,7 +445,7 @@ footer a { gap: 5px; min-height: 40px; }
 }
 @media (max-width: 374px) {
   :root { --gutter: 16px; }
-  .contacts a { font-size: .79rem; gap: 4px; }
+  .contacts a { font-size: .79rem; }
   .contacts .icon { width: 16px; }
   nav { gap: 5vw; }
   .theme-toggle { margin-left: 14px; }

@@ -47,9 +47,9 @@ body {
 }
 .wrap { width: min(1140px, 100% - 2 * var(--gutter)); margin-inline: auto; }
 ::selection { background: #f1c7a9; color: #172936; }
-p, ul, h1, h2, h3 { margin: 0; }
+p, ul, h1, h2, h3, h4 { margin: 0; }
 p + p { margin-top: 1em; }
-h1, h2, h3 {
+h1, h2, h3, h4 {
   font-family: var(--serif);
   font-weight: 500;
   line-height: 1.1;
@@ -58,7 +58,7 @@ h1, h2, h3 {
 }
 h1 { font-size: clamp(3.2rem, 5.3vw, 4.75rem); letter-spacing: -.036em; }
 h2 { font-size: clamp(1.91rem, 2.65vw, 2.38rem); }
-h3 { font-size: 1.5rem; line-height: 1.27; letter-spacing: -.016em; }
+h3, h4 { font-size: 1.5rem; line-height: 1.27; letter-spacing: -.016em; }
 strong { font-weight: 610; }
 sup { font-size: .72em; line-height: 0; }
 img { display: block; max-width: 100%; height: auto; }
@@ -234,8 +234,8 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
 .work { display: grid; grid-template-columns: 16% 1fr; gap: 4%; padding-block: 34px 28px; }
 .work + .work, .paper + .paper { border-top: 1px solid var(--faint); }
 .figure { align-self: start; justify-self: center; }
-.work h3, .paper h3 { text-wrap: balance; }
-h3 .icon { width: .76em; height: .76em; color: var(--accent); margin-left: .15em; vertical-align: .04em; }
+.work h3, .paper :is(h3, h4) { text-wrap: balance; }
+:is(h3, h4) .icon { width: .76em; height: .76em; color: var(--accent); margin-left: .15em; vertical-align: .04em; }
 .authors { margin-top: 9px; }
 .authors, .journal { font-size: .95rem; line-height: 1.55; }
 .authors strong { color: var(--ink); }
@@ -258,10 +258,14 @@ details[open] .icon { transform: rotate(180deg); }
 details p { margin: 8px 0; max-width: 78ch; font-size: .975rem; }
 .note { display: flex; flex-wrap: wrap; font-size: .84rem; color: var(--muted); gap: 0 1.3em; margin: 22px 0; }
 .page-head { padding: 68px 0 40px; }
-.page-head h1 { font-size: clamp(3rem, 5vw, 4.25rem); }
+.publication-links { display: flex; gap: 4px clamp(20px, 3vw, 36px); flex-wrap: wrap; }
+#preprint-title { letter-spacing: -.036em; }
+#preprints { margin-top: 40px; border-top: 1px solid var(--line); }
+#preprints .year-group > h3 { font-size: clamp(1.91rem, 2.65vw, 2.38rem); line-height: 1.1; letter-spacing: -.028em; }
+.page-head :is(h1, h2) { font-size: clamp(3rem, 5vw, 4.25rem); }
 .team-row, .year-group { display: grid; border-top: 1px solid var(--line); }
 .year-group { grid-template-columns: 15% 1fr; padding-block: 10px; }
-.year-group h2 { color: var(--accent); margin-top: 30px; font-weight: 440; }
+.year-group > :is(h2, h3) { color: var(--accent); margin-top: 30px; font-weight: 440; }
 .paper { padding: 28px 0 28px 48px; position: relative; }
 .number { position: absolute; left: 0; top: 30px; color: var(--muted); font-size: .89rem; font-variant-numeric: tabular-nums; }
 .team-row { grid-template-columns: 34% 1fr; gap: 4%; padding: 48px 0; }
@@ -325,10 +329,10 @@ footer a { gap: 5px; min-height: 40px; }
   .work { grid-template-columns: 19% 1fr; gap: 5%; padding-block: 26px 20px; }
   .paper { padding: 22px 0 22px 32px; }
   .number { top: 23px; }
-  .work h3, .paper h3 { font-size: 1.32rem; }
+  .work h3, .paper :is(h3, h4) { font-size: 1.32rem; }
   .year-group, .team-row { grid-template-columns: 100%; gap: 0; }
   .page-head { padding-block: 40px 24px; }
-  .year-group h2 { margin-top: 19px; }
+  .year-group > :is(h2, h3) { margin-top: 19px; }
   .team-row { gap: 22px; padding: 32px 0; }
   .investigator h3 { font-size: 1.4rem; }
   main + footer { margin-top: 20px; }
@@ -359,7 +363,7 @@ footer a { gap: 5px; min-height: 40px; }
   .figure { display: none; }
   .section-head, .page-head { flex-direction: column; align-items: start; gap: 2px; }
   .section-head { border-bottom: 1px solid var(--faint); }
-  .page-head h1 { font-size: 2.7rem; }
+  .page-head :is(h1, h2) { font-size: 2.7rem; }
   .section-head .more, .page-head .more { font-size: .9rem; }
   .investigator { align-items: start; gap: 18px; }
   .investigator > a { width: 80px; }

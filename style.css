@@ -1,4 +1,4 @@
-/* Local Latin fonts. Chinese characters use the reader's system fonts. */
+/* Local fonts */
 @font-face {
   font-family: Newsreader;
   src: url("fonts/newsreader.woff2") format("woff2");
@@ -152,15 +152,12 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
 .profile .portrait { grid-area: 1 / 1 / -1 / 2; }
 .profile .portrait, .investigator .portrait { background: white; }
 .identity { grid-area: 2 / 2; }
-.identity h1 { line-height: 1; margin: .14em 0 .16em; }
-.identity [lang] {
-  font-family: "Songti SC", STSong, SimSun, "Noto Serif CJK SC", serif;
-  font-size: .42em;
-  font-weight: 400;
-  letter-spacing: .08em;
-  white-space: nowrap;
-  vertical-align: .18em;
-  color: var(--muted);
+.identity h1 {
+  font-size: clamp(2.25rem, 1.85rem + 1.8vw, 3.375rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -.024em;
+  margin: .14em 0 .17em;
 }
 .identity p { margin: 0; line-height: 1.55; }
 .role { font-size: 1.23rem; font-weight: 550; letter-spacing: -.02em; color: var(--ink); }
@@ -176,7 +173,7 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
   grid-area: 1 / 3 / -1 / 4;
   position: relative;
   width: 100%;
-  max-width: 520px;
+  max-width: 468px;
   justify-self: end;
   isolation: isolate;
 }
@@ -259,10 +256,9 @@ details p { margin: 8px 0; max-width: 78ch; font-size: .975rem; }
 .note { display: flex; flex-wrap: wrap; font-size: .84rem; color: var(--muted); gap: 0 1.3em; margin: 22px 0; }
 .page-head { padding: 68px 0 40px; }
 .publication-links { display: flex; gap: 4px clamp(20px, 3vw, 36px); flex-wrap: wrap; }
-#preprint-title { letter-spacing: -.036em; }
-#preprints { margin-top: 40px; border-top: 1px solid var(--line); }
-#preprints .year-group > h3 { font-size: clamp(1.91rem, 2.65vw, 2.38rem); line-height: 1.1; letter-spacing: -.028em; }
-.page-head :is(h1, h2) { font-size: clamp(3rem, 5vw, 4.25rem); }
+#publications { margin-top: 40px; border-top: 1px solid var(--line); }
+.year-group > h3 { font-size: clamp(1.91rem, 2.65vw, 2.38rem); line-height: 1.1; letter-spacing: -.028em; }
+.page-head :is(h1, h2) { font-size: clamp(3rem, 5vw, 4.25rem); letter-spacing: -.036em; }
 .team-row, .year-group { display: grid; border-top: 1px solid var(--line); }
 .year-group { grid-template-columns: 15% 1fr; padding-block: 10px; }
 .year-group > :is(h2, h3) { color: var(--accent); margin-top: 30px; font-weight: 440; }
@@ -298,7 +294,6 @@ footer a { gap: 5px; min-height: 40px; }
 }
 @media (max-width: 920px) {
   .profile { grid-template-columns: 133px max-content 1fr; column-gap: 20px; min-height: 302px; }
-  .identity h1 { font-size: 3.18rem; }
   .contacts { gap: 16px; margin-top: 10px; }
   .contacts a, .location { font-size: .875rem; }
   .affiliation { font-size: .94rem; }
@@ -318,7 +313,6 @@ footer a { gap: 5px; min-height: 40px; }
   .theme-toggle::before { left: -7px; }
   .profile { grid-template-columns: min(27vw, 156px) 1fr; gap: 0 5vw; padding: 40px 0 30px; }
   .art { display: none; }
-  .identity h1 { font-size: clamp(2.1rem, 7.4vw, 3.3rem); }
   .affiliation { text-wrap: balance; }
   .overview { grid-template-columns: 1fr; gap: 36px; padding-block: 38px 32px; }
   .overview h2 { margin-bottom: 14px; }
@@ -352,7 +346,7 @@ footer a { gap: 5px; min-height: 40px; }
   .profile .portrait { width: 116px; z-index: 1; box-shadow: 0 0 0 5px var(--paper), 0 0 0 6px var(--line); }
   .art { display: block; width: min(100%,320px); opacity: .72; }
   .identity { grid-area: 2 / 1; }
-  .identity h1 { font-size: clamp(2.5rem, 11.5vw, 3rem); margin-block: 2px 10px; }
+  .identity h1 { margin-block: 3px 7px; }
   .contacts { grid-area: 3 / 1; justify-self: center; gap: min(6vw, 36px); margin-top: 14px; }
   .contacts a { font-size: .875rem; gap: 6px; }
   .role { font-size: 1rem; }

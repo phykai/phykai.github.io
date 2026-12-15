@@ -42,7 +42,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--text);
-  font: 300 16px/1.625 var(--font);
+  font: 350 16px/1.625 var(--font);
   -webkit-font-smoothing: antialiased;
   -webkit-text-size-adjust: 100%;
 }
@@ -334,7 +334,7 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
 .work h3, .paper :is(h3, h4) { font-weight: 550; text-wrap: balance; }
 :is(h3, h4) .icon { width: .76em; height: .76em; color: var(--accent); margin-left: .15em; vertical-align: .04em; }
 .authors { margin-top: 9px; }
-.authors, .journal { font-weight: 350; font-size: .94rem; line-height: 1.55; }
+.authors, .journal { font-weight: 400; font-size: .94rem; line-height: 1.55; }
 .authors strong { color: var(--ink); }
 .journal { color: var(--muted); margin-top: 2px; }
 details { margin-top: 6px; }

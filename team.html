@@ -8,8 +8,9 @@
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
   <script src="theme.js"></script>
+  <script src="news-scroll.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -82,29 +83,32 @@
         <h2 id="news-heading">Group News</h2>
         <a class="more" href="research.html">All publications <svg class="icon right" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
       </div>
-      <ol class="news-list" role="list" tabindex="0" aria-labelledby="news-heading">
-        <!-- Add new items at the top. Use the announcement month for preprints. -->
-        <li>
-          <div class="news-meta"><time datetime="2026-11-23">2026.11</time> <span>Seminar</span></div>
-          <p>At the Asia Pacific Center for Theoretical Physics, Kai Zhang discussed <a href="https://www.apctp.org/theme/d/html/activities/activities02_read.php?id=2891&amp;page=1" target="_blank" rel="noopener noreferrer"><span class="term">strong-to-weak</span> spontaneous symmetry breaking</a> in open quantum systems.</p>
-        </li>
-        <li>
-          <div class="news-meta"><time datetime="2026-11">2026.11</time> <span>People</span></div>
-          <p><a href="#collaborators">Dr. Zi-xi Fang</a> joined the group as a Research Fellow.</p>
-        </li>
-        <li>
-          <div class="news-meta"><time datetime="2026-10">2026.10</time> <span>Preprint</span></div>
-          <p>Zi-xi Fang and Kai Zhang show how <a href="https://arxiv.org/abs/2610.00474" target="_blank" rel="noopener noreferrer"><span class="term">mixed-state</span> order decays</a> under local charge exchange. The decay is exponential for ℤ₂ symmetry and follows a power law for U(1) symmetry.</p>
-        </li>
-        <li>
-          <div class="news-meta"><time datetime="2026-08">2026.08</time> <span>People</span></div>
-          <p><a href="#students">Yuxuan Luo</a> joined the group as a PhD student under joint supervision with Xiamen University.</p>
-        </li>
-        <li>
-          <div class="news-meta"><time datetime="2026-05">2026.05</time> <span>Appointment</span></div>
-          <p><a href="https://person.zju.edu.cn/phykai" target="_blank" rel="noopener noreferrer">Kai Zhang</a> joined Zhejiang University as an Assistant Professor in the School of Physics.</p>
-        </li>
-      </ol>
+      <div class="news-panel">
+        <div class="news-scrollbar" aria-hidden="true" hidden><span></span></div>
+        <ol class="news-list" role="list" tabindex="0" aria-labelledby="news-heading">
+          <!-- Add new items at the top. Use the announcement month for preprints. -->
+          <li>
+            <div class="news-meta"><time datetime="2026-11-23">2026.11</time> <span>Seminar</span></div>
+            <p>At the Asia Pacific Center for Theoretical Physics, Kai Zhang discussed <a href="https://www.apctp.org/theme/d/html/activities/activities02_read.php?id=2891&amp;page=1" target="_blank" rel="noopener noreferrer"><span class="term">strong-to-weak</span> spontaneous symmetry breaking</a> in open quantum systems.</p>
+          </li>
+          <li>
+            <div class="news-meta"><time datetime="2026-11">2026.11</time> <span>People</span></div>
+            <p><a href="#collaborators">Dr. Zi-xi Fang</a> joined the group as a Research Fellow.</p>
+          </li>
+          <li>
+            <div class="news-meta"><time datetime="2026-10">2026.10</time> <span>Preprint</span></div>
+            <p>Zi-xi Fang and Kai Zhang show how <a href="https://arxiv.org/abs/2610.00474" target="_blank" rel="noopener noreferrer"><span class="term">mixed-state</span> order decays</a> under local charge exchange. The decay is exponential for ℤ₂ symmetry and follows a power law for U(1) symmetry.</p>
+          </li>
+          <li>
+            <div class="news-meta"><time datetime="2026-08">2026.08</time> <span>People</span></div>
+            <p><a href="#students">Yuxuan Luo</a> joined the group as a PhD student under joint supervision with Xiamen University.</p>
+          </li>
+          <li>
+            <div class="news-meta"><time datetime="2026-05">2026.05</time> <span>People</span></div>
+            <p><a href="https://person.zju.edu.cn/phykai" target="_blank" rel="noopener noreferrer">Kai Zhang</a> joined Zhejiang University as an Assistant Professor in the School of Physics.</p>
+          </li>
+        </ol>
+      </div>
     </section>
     <section class="team-row" id="openings">
       <h2>Open Positions</h2>

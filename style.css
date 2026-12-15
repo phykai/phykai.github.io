@@ -389,23 +389,50 @@ details[open] > summary .icon { transform: rotate(180deg); }
 
 /* Group news */
 #group-news { scroll-margin-top: 12px; }
+.news-scrollbar { display: none; }
 .news-list { margin: 0; padding: 0; list-style: none; }
 @media screen {
+  .news-panel { position: relative; min-width: 0; margin-block: -1rem; }
   .news-list {
     block-size: 19.5rem;
     max-block-size: 55svh;
     overflow-y: auto;
-    margin-block: -1rem;
     padding-block: 1rem 1.5rem;
-    padding-inline-end: .75rem;
+    padding-inline-end: 1rem;
     scroll-padding-block: 1.5rem;
-    scrollbar-gutter: stable;
     scrollbar-width: thin;
     scrollbar-color: var(--muted) var(--faint);
   }
   .news-list:not(:focus-within) {
     mask-image: linear-gradient(transparent, black 1rem, black calc(100% - 1.5rem), transparent);
   }
+}
+/* Keep a wide drag target around the narrow bar, outside the list's fade. */
+@media screen and (forced-colors: none) {
+  .news-scrollbar:not([hidden]) + .news-list { scrollbar-width: none; }
+  .news-scrollbar:not([hidden]) + .news-list::-webkit-scrollbar { display: none; }
+  .news-scrollbar:not([hidden]) {
+    display: block;
+    position: absolute;
+    z-index: 1;
+    inset-block: 1rem;
+    right: -10px;
+    width: 24px;
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+  }
+  .news-scrollbar::before, .news-scrollbar span::before {
+    content: "";
+    position: absolute;
+    inset: 0 10px;
+    border-radius: 4px;
+  }
+  .news-scrollbar::before { background: var(--faint); }
+  .news-scrollbar span { display: block; position: relative; color: var(--muted); opacity: .75; cursor: grab; }
+  .news-scrollbar span::before { background: currentColor; }
+  .news-scrollbar:hover span { opacity: 1; }
+  .news-scrollbar:active span { color: var(--accent); cursor: grabbing; }
 }
 .news-list li {
   display: grid;

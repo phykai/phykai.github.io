@@ -390,6 +390,23 @@ details[open] > summary .icon { transform: rotate(180deg); }
 /* Group news */
 #group-news { scroll-margin-top: 12px; }
 .news-list { margin: 0; padding: 0; list-style: none; }
+@media screen {
+  .news-list {
+    block-size: 19.5rem;
+    max-block-size: 55svh;
+    overflow-y: auto;
+    margin-block: -1rem;
+    padding-block: 1rem 1.5rem;
+    padding-inline-end: .75rem;
+    scroll-padding-block: 1.5rem;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted) var(--faint);
+  }
+  .news-list:not(:focus-within) {
+    mask-image: linear-gradient(transparent, black 1rem, black calc(100% - 1.5rem), transparent);
+  }
+}
 .news-list li {
   display: grid;
   grid-template-columns: 5.6rem minmax(0, 1fr);

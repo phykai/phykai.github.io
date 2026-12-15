@@ -8,7 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="style.css?v=17">
   <script src="theme.js"></script>
 </head>
 <body>
@@ -82,7 +82,7 @@
         <h2 id="news-heading">Group News</h2>
         <a class="more" href="research.html">All publications <svg class="icon right" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
       </div>
-      <ol class="news-list" role="list">
+      <ol class="news-list" role="list" tabindex="0" aria-labelledby="news-heading">
         <!-- Add new items at the top. Use the announcement month for preprints. -->
         <li>
           <div class="news-meta"><time datetime="2026-11-23">2026.11</time> <span>Seminar</span></div>

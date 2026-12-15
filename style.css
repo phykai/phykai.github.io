@@ -233,6 +233,55 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
 .interests a:hover, .interests a:hover .direction { color: var(--accent); }
 .interests a:hover .direction { transform: var(--arrow-turn, translateX(3px)); }
 
+/* Academic background */
+.academic-profile {
+  display: grid;
+  grid-template-columns: 1fr 1.04fr;
+  gap: clamp(40px, 5.8vw, 82px);
+  padding-block: clamp(38px, 3.6vw, 52px);
+  border-bottom: 1px solid var(--line);
+  line-height: 1.5;
+  text-wrap: pretty;
+  font-variant-numeric: tabular-nums;
+}
+.academic-profile h2 {
+  font-size: clamp(1.6rem, 2.6vw, 2.06rem);
+  line-height: 1.15;
+  margin-bottom: 20px;
+  text-wrap: balance;
+  break-after: avoid;
+}
+.academic-profile > div { display: flex; flex-direction: column; justify-content: space-between; gap: 35px; }
+.academic-profile ul { list-style: none; padding: 0; }
+.academic-profile li { break-inside: avoid; }
+.academic-profile p + p { margin-top: 3px; }
+.honors li { display: grid; grid-template-columns: max-content 1fr; gap: 16px; }
+.honors li + li { margin-top: 10px; }
+.honors time, .period { color: var(--accent); font-weight: 550; white-space: nowrap; }
+.credential {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 18px;
+  color: var(--ink);
+  font-size: 1.075rem;
+}
+.period { font-size: .96rem; }
+.training { display: flex; flex-direction: column; }
+.training ul { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 26px; }
+@media (max-width: 920px) {
+  .academic-profile { grid-template-columns: 1fr; gap: 32px; }
+  .academic-profile > div { gap: 32px; }
+  .academic-profile h2 { font-size: 1.72rem; margin-bottom: 16px; }
+  .training ul { gap: 22px; }
+}
+@media (max-width: 560px) {
+  .academic-profile { font-size: .96rem; }
+  .honors li { gap: 12px; }
+  .credential { flex-direction: column; }
+  .period { font-size: .9rem; }
+}
+
 /* A topic link selects a reading list. Older browsers show all three in order. */
 .topic { padding-top: 44px; scroll-margin-top: clamp(0px, 100svh - 490px, 380px); }
 @supports selector(:has(:target)) {

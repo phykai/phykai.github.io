@@ -10,6 +10,8 @@
   --km-line: var(--line);
   --km-blue: #173f58;
   --km-slate: #416578;
+  --km-roman: var(--serif);
+  --km-sans: Inter,"Helvetica Neue",Arial,sans-serif;
 }
 [data-theme="dark"] .home-map {
   --km-orange: #ffb17e;
@@ -19,7 +21,7 @@
 #research-map {
   background: var(--km-paper);
   color: var(--km-ink);
-  font: 350 15px/1.55 var(--font);
+  font: 400 15px/1.55 var(--km-sans);
   -webkit-font-smoothing: antialiased;
   text-align: left;
   padding: clamp(30px,4vw,48px) 0;
@@ -46,9 +48,9 @@
 #research-map .km-head, #research-map .km-nav { justify-content:space-between; gap:6px 14px; }
 #research-map .km-head { flex-wrap:wrap; padding-bottom:10px; }
 #research-map .km-head h2 {
-  font: 600 clamp(1.4rem,2vw,1.7rem)/1.2 var(--font);
+  font: 500 clamp(1.91rem,2.65vw,2.38rem)/1.1 var(--km-roman);
   color: var(--km-ink);
-  letter-spacing:-.016em;
+  letter-spacing:-.028em;
   padding-top:4px;
 }
 #research-map .km-key { gap:18px; color: var(--km-muted); font-size:13px; }
@@ -84,17 +86,17 @@
 }
 #research-map .km-graph .km-field {
   white-space: nowrap;
-  font: 600 clamp(13px,2.41cqw,22px)/1.17 var(--font);
+  font: 500 clamp(17px,3.12cqw,28px)/1.08 var(--km-roman);
   color:var(--km-ink);
   letter-spacing:-.022em;
-  padding:2px;
+  padding:6px 2px 0;
   transition: color .2s;
 }
-#research-map .km-graph .km-field[data-n="0"] { font-size:clamp(17px,3.2cqw,27px); }
+#research-map .km-graph .km-field[data-n="0"] { font-size:clamp(21px,3.9cqw,32px); }
 #research-map .km-graph .km-field:hover { color:var(--km-rust); }
 #research-map .km-graph .km-field .km-narrow { display:none; }
 #research-map .km-graph .km-label {
-  font: 450 clamp(11px,1.79cqw,15px)/1.32 var(--font);
+  font: 500 clamp(11.5px,1.94cqw,15.5px)/1.32 var(--km-sans);
   letter-spacing:-.01em;
   color:var(--km-copy);
   white-space:nowrap;
@@ -135,16 +137,16 @@
 }
 #research-map .km-reader { border-top:1px solid var(--km-line); padding:11px 0 0; align-self:start; }
 #research-map .km-chapter {
-  color:var(--km-rust); font:600 11.5px/1.4 var(--font);
+  color:var(--km-rust); font:600 11.5px/1.4 var(--km-sans);
   text-transform: uppercase; letter-spacing:.095em;
 }
 #research-map .km-step { gap:4px; margin-right:-9px; }
-#research-map .km-step button { width:34px; height:38px; font:400 26px/1 var(--font); padding-bottom:4px; color:var(--km-copy); }
+#research-map .km-step button { width:34px; height:38px; font:400 26px/1 var(--km-sans); padding-bottom:4px; color:var(--km-copy); }
 #research-map .km-step button:hover { color:var(--km-rust); }
 #research-map .km-position { font-size:12.5px; font-variant-numeric:tabular-nums; color:var(--km-muted); white-space:nowrap; }
 #research-map .km-reference { padding-top:5px; }
 #research-map .km-reference h3 {
-  font:550 clamp(17px,2.9cqw,22px)/1.32 var(--font);
+  font:500 clamp(20px,3.32cqw,25px)/1.21 var(--km-roman);
   letter-spacing:-.016em;
   color:var(--km-ink); text-wrap:balance;
 }
@@ -152,15 +154,15 @@
 #research-map .km-reference a:hover,
 #research-map .km-out { color:var(--km-rust); }
 #research-map .km-reference .km-word {display:inline-block; max-width:100%;}
-#research-map .km-out { font:400 .78em var(--font); }
-#research-map .km-reference p { font-weight:400; text-wrap:pretty; color:var(--km-copy); margin-top:7px; font-size:clamp(13px,1.98cqw,15px); line-height:1.52; }
+#research-map .km-out { font:400 .78em var(--km-sans); }
+#research-map .km-reference p { text-wrap:pretty; color:var(--km-copy); margin-top:7px; font-size:clamp(13px,1.98cqw,15px); line-height:1.52; }
 #research-map .km-reference .km-venue { color:var(--km-muted); margin-top:2px; }
 #research-map .km-reference strong { color:var(--km-ink); font-weight:600; }
 @container (width >= 990px) {
   #research-map .km-layout { grid-template-columns:minmax(0,1.92fr) minmax(0,1fr); gap:4.2cqw; }
   #research-map .km-reader { align-self:start; margin:6cqw 0 0; border-top:none; padding:8px 0 14px 3cqw; border-left:1px solid var(--km-line); }
   #research-map .km-reference { padding-top:12px; }
-  #research-map .km-reference h3 { font-size:clamp(18px,1.82cqw,21px); }
+  #research-map .km-reference h3 { font-size:clamp(23px,2.22cqw,26px); }
   #research-map .km-reference p { margin-top:16px; line-height:1.55; font-size:14px; }
   #research-map .km-layout .km-graph { margin:18px auto 8px; }
 }
@@ -174,9 +176,9 @@
 }
 @container (width < 485px) {
   #research-map .km-graph .km-field .km-narrow { display:inline; }
-  #research-map .km-graph .km-field { font-size:clamp(12px,3.84cqw,16px); }
-  #research-map .km-graph .km-field[data-n="0"] { font-size:clamp(16px,5.32cqw,22px); }
-  #research-map .km-graph .km-label { font-size:clamp(10.5px,3.27cqw,13px); }
+  #research-map .km-graph .km-field { font-size:clamp(14px,4.54cqw,19px); }
+  #research-map .km-graph .km-field[data-n="0"] { font-size:clamp(19px,6.4cqw,25px); }
+  #research-map .km-graph .km-label { font-size:clamp(11px,3.45cqw,13.5px); }
   #research-map .km-graph .km-node span { width:clamp(7.6px,2.65cqw,10px); }
   #research-map .km-reader { padding-top:6px; }
   #research-map .km-graph .km-label { min-height:24px; }

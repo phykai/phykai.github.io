@@ -164,6 +164,8 @@ nav a:is([aria-current], :hover)::after { transform: scaleX(1); }
 .affiliation { font-size: 1.055rem; }
 .identity .location { gap: 6px; margin-top: 7px; color: var(--muted); font-size: .93rem; }
 .location .pin { width: 16px; height: 16px; }
+.location .divider { margin-inline: .22em; color: var(--accent); font-weight: 600; }
+.location .birth-year { white-space: nowrap; }
 .contacts { grid-area: 3 / 2; margin-top: 18px; color: var(--accent); gap: 24px; }
 .contacts a { font-size: .94rem; font-weight: 525; gap: 7px; min-height: 40px; }
 .contacts a:hover, .more:hover { text-decoration: underline; }

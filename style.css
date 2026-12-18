@@ -582,6 +582,19 @@ footer a { gap: 5px; min-height: 40px; }
   .investigator { flex-direction: column; }
   .note { gap: 2px 1em; }
 }
+/* Keep the five profile links together on narrow screens. */
+.profile .contacts a { white-space: nowrap; }
+@media (min-width: 1101px) {
+  .profile .contacts { gap: 20px; }
+}
+@media (max-width: 920px) {
+  .profile .contacts .icon { display: none; }
+  .profile .contacts { gap: 0 22px; }
+}
+@media (max-width: 760px) {
+  .profile .contacts { width: min(100%, 355px); flex-wrap: wrap; gap: 0 8px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
   *, *::after { transition: none !important; }

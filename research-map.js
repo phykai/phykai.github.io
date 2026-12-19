@@ -2,8 +2,8 @@
   const root=document.getElementById('research-map');
   if (!root) return;
   const main = root.closest('main');
-  const names = ['non-hermitian', 'dynamics', 'mixed-state'];
   const interestLinks = main.querySelectorAll('.interests li a');
+  const names = Array.from(interestLinks, link => link.hash.slice(1));
 
   // J and P correspond to journal articles and preprints on the Research page.
   const research = {
@@ -239,8 +239,8 @@
   // The locations group related papers. They do not encode a citation or time axis.
   const fields=[
     ['Non-Hermitian<br>Physics',[193,219],[180,157],'J1'],
-    ['Nonequilibrium<br>Many-Body<br class="km-narrow"> Dynamics',[536,111],[90,435],'J20'],
-    ['Mixed-State<br>Phases of<br class="km-narrow"> Matter',[542,334],[270,435],'P4']
+    ['Mixed-State<br>Phases of<br class="km-narrow"> Matter',[536,111],[90,435],'P4'],
+    ['Nonequilibrium<br>Many-Body<br class="km-narrow"> Dynamics',[542,334],[270,435],'J20']
   ];
   const topics=[
     {label:'Spectral topology',f:0,keys:['J1','J3','J15','J10','J21'],wide:[0,193,22],phone:[0,180,21]},
@@ -249,10 +249,10 @@
     {label:'Bound states',f:0,keys:['J6','J14','P2'],wide:[180,191,421],phone:[180,180,286]},
     {label:'Transport',f:0,keys:['J11','J13','J17'],wide:[233,54,380],phone:[238,50,264]},
     {label:'Spectral<br>dynamics',f:0,keys:['J5','J12','P3'],wide:[307,55,59],phone:[302,49,44]},
-    {label:'Many-body backflow',f:1,keys:['J20'],wide:[10,568,15],phone:[0,90,330]},
-    {label:'Helical damping',f:1,keys:['J2'],wide:[197,500,222],phone:[180,90,544]},
-    {label:'Order relaxation',f:2,keys:['P4'],wide:[35,639,222],phone:[0,270,330]},
-    {label:'Dynamical scaling',f:2,keys:['P1'],wide:[170,566,430],phone:[180,270,544]}
+    {label:'Order relaxation',f:1,keys:['P4'],wide:[10,568,15],phone:[0,90,330]},
+    {label:'Dynamical scaling',f:1,keys:['P1'],wide:[202,490,222],phone:[180,90,544]},
+    {label:'Many-body backflow',f:2,keys:['J20'],wide:[39,642,222],phone:[0,270,330]},
+    {label:'Helical damping',f:2,keys:['J2'],wide:[170,566,430],phone:[180,270,544]}
   ];
   const keys=topics.flatMap(t=>t.keys);
   const paperButtons={};

@@ -7,6 +7,13 @@
 
   // J and P correspond to journal articles and preprints on the Research page.
   const research = {
+    "P5": {
+      "url": "https://arxiv.org/abs/2612.34821",
+      "title": "No-Go Theorem on Strong-to-Weak Spontaneous Symmetry Breaking",
+      "authors": "Zi-Xi Fang, Chen Fang, <strong>Kai Zhang</strong>",
+      "venue": "<em>arXiv</em>:2612.34821 (2026).",
+      "year": "2026"
+    },
     "P4": {
       "url": "https://arxiv.org/abs/2610.00474",
       "title": "Algebraic Relaxation of Strong-to-Weak Symmetry-Breaking Order via Charge-Sector Broadening",
@@ -239,7 +246,7 @@
   // The locations group related papers. They do not encode a citation or time axis.
   const fields=[
     ['Non-Hermitian<br>Physics',[193,219],[180,157],'J1'],
-    ['Mixed-State<br>Phases of<br class="km-narrow"> Matter',[536,111],[90,435],'P4'],
+    ['Mixed-State<br>Phases of<br class="km-narrow"> Matter',[536,111],[90,435],'P5'],
     ['Nonequilibrium<br>Many-Body<br class="km-narrow"> Dynamics',[542,334],[270,435],'J20']
   ];
   const topics=[
@@ -249,7 +256,8 @@
     {label:'Bound states',f:0,keys:['J6','J14','P2'],wide:[180,191,421],phone:[180,180,286]},
     {label:'Transport',f:0,keys:['J11','J13','J17'],wide:[233,54,380],phone:[238,50,264]},
     {label:'Spectral<br>dynamics',f:0,keys:['J5','J12','P3'],wide:[307,55,59],phone:[302,49,44]},
-    {label:'Order relaxation',f:1,keys:['P4'],wide:[10,568,15],phone:[0,90,330]},
+    {label:'No-go<br class="km-narrow"> theorem',f:1,keys:['P5'],wide:[-31,475,17],phone:[-32,46,330]},
+    {label:'Order<br class="km-narrow"> relaxation',f:1,keys:['P4'],wide:[31,615,17],phone:[32,134,330]},
     {label:'Dynamical scaling',f:1,keys:['P1'],wide:[202,490,222],phone:[180,90,544]},
     {label:'Many-body backflow',f:2,keys:['J20'],wide:[39,642,222],phone:[0,270,330]},
     {label:'Helical damping',f:2,keys:['J2'],wide:[170,566,430],phone:[180,270,544]}

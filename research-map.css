@@ -94,7 +94,7 @@
 }
 #research-map .km-graph .km-field[data-n="0"] { font-size:clamp(21px,3.9cqw,32px); }
 #research-map .km-graph .km-field:hover { color:var(--km-rust); }
-#research-map .km-graph .km-field .km-narrow { display:none; }
+#research-map .km-graph .km-narrow { display:none; }
 #research-map .km-graph .km-label {
   font: 500 clamp(11.5px,1.94cqw,15.5px)/1.32 var(--km-sans);
   letter-spacing:-.01em;
@@ -175,7 +175,7 @@
   #research-map .km-position { font-size:12px; }
 }
 @container (width < 485px) {
-  #research-map .km-graph .km-field .km-narrow { display:inline; }
+  #research-map .km-graph .km-narrow { display:inline; }
   #research-map .km-graph .km-field { font-size:clamp(14px,4.54cqw,19px); }
   #research-map .km-graph .km-field[data-n="0"] { font-size:clamp(19px,6.4cqw,25px); }
   #research-map .km-graph .km-label { font-size:clamp(11px,3.45cqw,13.5px); }

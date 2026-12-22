@@ -94,7 +94,7 @@
     "J14": {
       "url": "https://www.nature.com/articles/s42005-025-02037-w",
       "title": "Tailoring bound state geometry in high-dimensional non-hermitian systems",
-      "authors": "Ao Yang, Zixi Fang, <strong>Kai Zhang</strong>, Chen Fang",
+      "authors": "Ao Yang, Zi-Xi Fang, <strong>Kai Zhang</strong>, Chen Fang",
       "venue": "<em>Commun. Phys.</em> <strong>8</strong>, 124 (2025).",
       "year": "2025"
     },
@@ -150,7 +150,7 @@
     "J6": {
       "url": "https://link.aps.org/doi/10.1103/PhysRevB.108.165132",
       "title": "Point-gap bound states in non-Hermitian systems",
-      "authors": "Zixi Fang, Chen Fang, <strong>Kai Zhang</strong>",
+      "authors": "Zi-Xi Fang, Chen Fang, <strong>Kai Zhang</strong>",
       "venue": "<em>Phys. Rev. B</em> <strong>108</strong>, 165132 (2023).",
       "year": "2023"
     },

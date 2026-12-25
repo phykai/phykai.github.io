@@ -1,60 +1,81 @@
 (() => {
   const label = document.querySelector('.visitor-number');
   if (!label || location.origin !== 'https://phykai.github.io' || window.top !== window.self) return;
-  if (/bot\b|crawler|spider|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent)) return;
 
-  // Each browser keeps its assigned number. Only a first visit calls Abacus.
   const key = 'home-8876504425a54362';
   const storageKey = 'kai-visitor-' + key;
   const valid = n => Number.isSafeInteger(n) && n > 0;
+  const visible = () => !document.prerendering && document.visibilityState === 'visible' && navigator.onLine;
+  const automated = /bot\b|crawler|spider|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent);
+  let checked = false;
+  let busy = false;
+  let lastRead = 0;
+  let nearFooter = !('IntersectionObserver' in window);
 
-  function show(n) {
-    label.querySelector('b').textContent = n.toLocaleString('en-US');
-    label.hidden = false;
+  // Old positive visitor numbers are receipts, never the total. Claim the first
+  // visit before sending it so concurrent tabs and fast reloads do not replay it.
+  function claimVisit() {
+    if (!visible() || automated) return false;
+    try {
+      if (valid(Number(localStorage.getItem(storageKey)))) return false;
+      localStorage.setItem(storageKey, '1');
+      return localStorage.getItem(storageKey) === '1';
+    } catch {
+      // Without persistent storage, just read the total.
+      return false;
+    }
   }
 
-  async function assign() {
-    // Check inside the lock so two tabs opened together share one number.
-    const saved = Number(localStorage.getItem(storageKey));
-    if (valid(saved)) return show(saved);
-    if (document.visibilityState !== 'visible') return;
-
-    // Skip counting if the browser cannot persist a number across reloads.
-    localStorage.setItem(storageKey, '0');
-    if (localStorage.getItem(storageKey) !== '0') return;
-
-    // The corresponding /get/ endpoint reads the total without incrementing.
+  async function refresh() {
+    if (busy || !visible()) return;
+    busy = true;
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 8000);
     try {
-      const response = await fetch('https://abacus.jasoncameron.dev/hit/phykai.github.io/' + key, {
+      let first = false;
+      if (!checked) {
+        first = navigator.locks ? await navigator.locks.request(storageKey, claimVisit) : claimVisit();
+        if (!first && !visible()) return;
+        checked = true;
+      }
+
+      // /hit increments and returns the total. Every other request is read-only.
+      const action = first ? 'hit' : 'get';
+      const response = await fetch(`https://abacus.jasoncameron.dev/${action}/phykai.github.io/${key}`, {
         credentials: 'omit',
         referrerPolicy: 'no-referrer',
         cache: 'no-store',
         signal: controller.signal
       });
-      if (!response.ok) return;
+      if (!response.ok) {
+        // A rate-limited hit was rejected. Allow a new attempt on a later visit.
+        if (first && response.status === 429) localStorage.removeItem(storageKey);
+        return;
+      }
       const { value } = await response.json();
       if (!valid(value)) return;
-      localStorage.setItem(storageKey, String(value));
-      show(value);
+      label.querySelector('b').textContent = value.toLocaleString('en-US');
+      label.hidden = false;
+      lastRead = Date.now();
+    } catch {
+      // Keep the last confirmed total. A lost response must not trigger another hit.
     } finally {
       clearTimeout(timer);
+      busy = false;
     }
   }
 
-  async function start() {
-    if (document.prerendering || document.visibilityState !== 'visible') return;
-    document.removeEventListener('visibilitychange', start);
-    document.removeEventListener('prerenderingchange', start);
-    try {
-      if (navigator.locks) await navigator.locks.request(storageKey, assign);
-      else await assign();
-    } catch {
-      // Storage or the counter may be unavailable. Leave the footer unchanged.
-    }
+  // Update when returning to Home, and while the visitor is reading the footer.
+  document.addEventListener('visibilitychange', refresh);
+  document.addEventListener('prerenderingchange', refresh);
+  window.addEventListener('online', refresh);
+  window.addEventListener('pageshow', event => { if (event.persisted) refresh(); });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      nearFooter = entry.isIntersecting;
+      if (nearFooter && Date.now() - lastRead > 5000) refresh();
+    }, { rootMargin: '160px' }).observe(label.closest('footer'));
   }
-  document.addEventListener('visibilitychange', start);
-  document.addEventListener('prerenderingchange', start);
-  start();
+  setInterval(() => { if (nearFooter) refresh(); }, 30000);
+  refresh();
 })();

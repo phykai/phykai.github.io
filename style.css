@@ -451,9 +451,9 @@ details[open] > summary .icon { transform: rotate(180deg); }
   color: var(--ink);
 }
 .news-list p { line-height: 1.6; text-wrap: pretty; }
-.news-list a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; }
-.news-list a .term { text-decoration: inherit; }
-.news-list a:hover { color: var(--ink); }
+.biography a, .news-list a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; }
+.biography a .term, .news-list a .term { text-decoration: inherit; }
+.biography a:hover, .news-list a:hover { color: var(--ink); }
 @media (max-width: 760px) {
   .news-heading { display: flex; align-items: center; justify-content: space-between; gap: 2px 16px; flex-wrap: wrap; }
   .news-heading .more { margin-top: 0; font-size: .9rem; }
